@@ -1,0 +1,394 @@
+[2026-05-31T02:49:45.547Z] [INFO] ============================================================
+[2026-05-31T02:49:45.549Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T02:49:45.549Z] [INFO] ============================================================
+[2026-05-31T02:49:45.550Z] [INFO] 初始化数据库连接...
+[2026-05-31T02:49:45.560Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T02:49:45.586Z] [INFO] 插入古代锡器种子数据...
+[2026-05-31T02:49:45.590Z] [INFO] 插入 6 条古代锡器数据
+[2026-05-31T02:49:45.591Z] [INFO] 插入工艺配方种子数据...
+[2026-05-31T02:49:45.593Z] [INFO] 插入 5 条工艺配方数据
+[2026-05-31T02:49:45.595Z] [INFO] 数据库初始化完成
+[2026-05-31T02:49:45.606Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T02:49:45.607Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T02:49:45.607Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T02:49:45.608Z] [INFO] ============================================================
+[2026-05-31T02:49:52.412Z] [INFO] 收到SIGINT信号，正在优雅关闭...
+[2026-05-31T02:49:52.413Z] [INFO] 开始优雅关闭，信号: SIGINT
+[2026-05-31T02:49:52.414Z] [INFO] 数据库连接已关闭
+[2026-05-31T02:49:52.414Z] [INFO] 数据库已安全关闭
+[2026-05-31T02:50:16.161Z] [INFO] ============================================================
+[2026-05-31T02:50:16.163Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T02:50:16.163Z] [INFO] ============================================================
+[2026-05-31T02:50:16.163Z] [INFO] 初始化数据库连接...
+[2026-05-31T02:50:16.170Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T02:50:16.189Z] [INFO] 数据库初始化完成
+[2026-05-31T02:50:16.194Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T02:50:16.195Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T02:50:16.195Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T02:50:16.196Z] [INFO] ============================================================
+[2026-05-31T02:50:58.885Z] [INFO] GET /api/health {"ip":"::1","timestamp":"2026-05-31T02:50:58.885Z"}
+[2026-05-31T02:50:58.896Z] [INFO] GET /api/artifacts {"ip":"::1","timestamp":"2026-05-31T02:50:58.896Z"}
+[2026-05-31T02:50:58.902Z] [INFO] GET /api/recipes {"ip":"::1","timestamp":"2026-05-31T02:50:58.902Z"}
+[2026-05-31T02:50:58.917Z] [INFO] POST /api/params {"ip":"::1","timestamp":"2026-05-31T02:50:58.917Z"}
+[2026-05-31T02:50:58.926Z] [INFO] 创建工艺参数: 测试工艺_1780195858905 (ID: 2) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T02:50:58.929Z] [INFO] GET /api/params {"ip":"::1","timestamp":"2026-05-31T02:50:58.929Z"}
+[2026-05-31T02:50:58.933Z] [INFO] POST /api/snapshots {"ip":"::1","timestamp":"2026-05-31T02:50:58.933Z"}
+[2026-05-31T02:50:58.934Z] [ERROR] 请求错误: POST /api/snapshots {"statusCode":500}
+[2026-05-31T02:54:04.835Z] [INFO] ============================================================
+[2026-05-31T02:54:04.837Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T02:54:04.837Z] [INFO] ============================================================
+[2026-05-31T02:54:04.837Z] [INFO] 初始化数据库连接...
+[2026-05-31T02:54:04.847Z] [INFO] 创建新数据库
+[2026-05-31T02:54:04.874Z] [INFO] 插入古代锡器种子数据...
+[2026-05-31T02:54:04.879Z] [INFO] 插入 6 条古代锡器数据
+[2026-05-31T02:54:04.880Z] [INFO] 插入工艺配方种子数据...
+[2026-05-31T02:54:04.883Z] [INFO] 插入 5 条工艺配方数据
+[2026-05-31T02:54:04.885Z] [INFO] 数据库初始化完成
+[2026-05-31T02:54:04.889Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T02:54:04.889Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T02:54:04.890Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T02:54:04.890Z] [INFO] ============================================================
+[2026-05-31T02:54:19.495Z] [INFO] GET /api/health {"ip":"::1","timestamp":"2026-05-31T02:54:19.495Z"}
+[2026-05-31T02:54:19.503Z] [INFO] GET /api/artifacts {"ip":"::1","timestamp":"2026-05-31T02:54:19.503Z"}
+[2026-05-31T02:54:19.506Z] [INFO] GET /api/recipes {"ip":"::1","timestamp":"2026-05-31T02:54:19.506Z"}
+[2026-05-31T02:54:19.516Z] [INFO] POST /api/params {"ip":"::1","timestamp":"2026-05-31T02:54:19.516Z"}
+[2026-05-31T02:54:19.519Z] [INFO] 创建工艺参数: 测试工艺_1780196059509 (ID: 1) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T02:54:19.521Z] [INFO] GET /api/params {"ip":"::1","timestamp":"2026-05-31T02:54:19.521Z"}
+[2026-05-31T02:54:19.523Z] [INFO] POST /api/snapshots {"ip":"::1","timestamp":"2026-05-31T02:54:19.523Z"}
+[2026-05-31T02:54:19.527Z] [ERROR] 请求错误: POST /api/snapshots {"statusCode":500}
+[2026-05-31T02:54:54.194Z] [INFO] 收到SIGINT信号，正在优雅关闭...
+[2026-05-31T02:54:54.195Z] [INFO] 开始优雅关闭，信号: SIGINT
+[2026-05-31T02:54:54.197Z] [INFO] 数据库连接已关闭
+[2026-05-31T02:54:54.197Z] [INFO] 数据库已安全关闭
+[2026-05-31T02:57:29.703Z] [INFO] ============================================================
+[2026-05-31T02:57:29.704Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T02:57:29.705Z] [INFO] ============================================================
+[2026-05-31T02:57:29.705Z] [INFO] 初始化数据库连接...
+[2026-05-31T02:57:29.713Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T02:57:29.734Z] [INFO] 数据库初始化完成
+[2026-05-31T02:57:29.736Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T02:57:29.737Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T02:57:29.737Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T02:57:29.737Z] [INFO] ============================================================
+[2026-05-31T02:57:41.546Z] [INFO] 收到SIGINT信号，正在优雅关闭...
+[2026-05-31T02:57:41.547Z] [INFO] 开始优雅关闭，信号: SIGINT
+[2026-05-31T02:57:41.549Z] [INFO] 数据库连接已关闭
+[2026-05-31T02:57:41.549Z] [INFO] 数据库已安全关闭
+[2026-05-31T02:58:39.283Z] [INFO] ============================================================
+[2026-05-31T02:58:39.284Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T02:58:39.285Z] [INFO] ============================================================
+[2026-05-31T02:58:39.285Z] [INFO] 初始化数据库连接...
+[2026-05-31T02:58:39.292Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T02:58:39.314Z] [INFO] 数据库初始化完成
+[2026-05-31T02:58:39.316Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T02:58:39.317Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T02:58:39.317Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T02:58:39.317Z] [INFO] ============================================================
+[2026-05-31T02:58:51.907Z] [INFO] 收到SIGINT信号，正在优雅关闭...
+[2026-05-31T02:58:51.909Z] [INFO] 开始优雅关闭，信号: SIGINT
+[2026-05-31T02:58:51.910Z] [INFO] 数据库连接已关闭
+[2026-05-31T02:58:51.911Z] [INFO] 数据库已安全关闭
+[2026-05-31T03:03:23.024Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:03:23.033Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:03:23.058Z] [INFO] 数据库初始化完成
+[2026-05-31T03:03:23.578Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:23.578Z"}
+[2026-05-31T03:03:23.585Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:23.585Z"}
+[2026-05-31T03:03:23.590Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:23.590Z"}
+[2026-05-31T03:03:23.595Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:23.595Z"}
+[2026-05-31T03:03:23.607Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:23.607Z"}
+[2026-05-31T03:03:23.612Z] [INFO] 创建工艺参数: 测试工艺_1780196603598 (ID: 2) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:03:23.615Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:23.615Z"}
+[2026-05-31T03:03:23.623Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:23.623Z"}
+[2026-05-31T03:03:23.625Z] [ERROR] 请求错误: POST /api/snapshots {"statusCode":500}
+[2026-05-31T03:03:23.629Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:03:44.655Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:03:44.663Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:03:44.685Z] [INFO] 数据库初始化完成
+[2026-05-31T03:03:45.199Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:45.199Z"}
+[2026-05-31T03:03:45.206Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:45.206Z"}
+[2026-05-31T03:03:45.209Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:45.209Z"}
+[2026-05-31T03:03:45.214Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:45.214Z"}
+[2026-05-31T03:03:45.226Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:45.226Z"}
+[2026-05-31T03:03:45.232Z] [INFO] 创建工艺参数: 测试工艺_1780196625217 (ID: 3) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:03:45.236Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:45.236Z"}
+[2026-05-31T03:03:45.239Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:03:45.239Z"}
+[2026-05-31T03:03:45.240Z] [ERROR] 请求错误: POST /api/snapshots {"statusCode":500}
+[2026-05-31T03:03:45.242Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:04:58.087Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:04:58.094Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:04:58.115Z] [INFO] 数据库初始化完成
+[2026-05-31T03:04:58.644Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:04:58.644Z"}
+[2026-05-31T03:04:58.653Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:04:58.653Z"}
+[2026-05-31T03:04:58.659Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:04:58.658Z"}
+[2026-05-31T03:04:58.665Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:04:58.665Z"}
+[2026-05-31T03:04:58.676Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:04:58.676Z"}
+[2026-05-31T03:04:58.682Z] [INFO] 创建工艺参数: 测试工艺_1780196698668 (ID: 4) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:04:58.686Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:04:58.686Z"}
+[2026-05-31T03:04:58.689Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:04:58.689Z"}
+[2026-05-31T03:04:58.690Z] [ERROR] 请求错误: POST /api/snapshots {"statusCode":500}
+[2026-05-31T03:04:58.694Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:06:22.685Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:06:22.692Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:06:22.712Z] [INFO] 检测到gloss_analysis表字段类型错误，正在重建表...
+[2026-05-31T03:06:22.725Z] [INFO] gloss_analysis表重建完成，字段类型已修复
+[2026-05-31T03:06:22.727Z] [INFO] 数据库初始化完成
+[2026-05-31T03:06:23.242Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:23.242Z"}
+[2026-05-31T03:06:23.247Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:23.247Z"}
+[2026-05-31T03:06:23.252Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:23.252Z"}
+[2026-05-31T03:06:23.255Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:23.255Z"}
+[2026-05-31T03:06:23.263Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:23.263Z"}
+[2026-05-31T03:06:23.266Z] [INFO] 创建工艺参数: 测试工艺_1780196783256 (ID: 5) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:06:23.268Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:23.268Z"}
+[2026-05-31T03:06:23.271Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:23.271Z"}
+[2026-05-31T03:06:23.272Z] [ERROR] 请求错误: POST /api/snapshots {"statusCode":500}
+[2026-05-31T03:06:23.276Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:06:57.329Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:06:57.342Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:06:57.376Z] [INFO] 数据库初始化完成
+[2026-05-31T03:06:57.891Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:57.891Z"}
+[2026-05-31T03:06:57.898Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:57.898Z"}
+[2026-05-31T03:06:57.903Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:57.903Z"}
+[2026-05-31T03:06:57.908Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:57.908Z"}
+[2026-05-31T03:06:57.920Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:57.920Z"}
+[2026-05-31T03:06:57.927Z] [INFO] 创建工艺参数: 测试工艺_1780196817910 (ID: 6) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:06:57.929Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:57.929Z"}
+[2026-05-31T03:06:57.932Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:06:57.932Z"}
+[2026-05-31T03:06:57.934Z] [ERROR] 请求错误: POST /api/snapshots {"statusCode":500}
+[2026-05-31T03:06:57.940Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:07:53.716Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:07:53.724Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:07:53.747Z] [INFO] 数据库初始化完成
+[2026-05-31T03:07:54.274Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:07:54.274Z"}
+[2026-05-31T03:07:54.291Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:07:54.291Z"}
+[2026-05-31T03:07:54.294Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:07:54.294Z"}
+[2026-05-31T03:07:54.298Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:07:54.298Z"}
+[2026-05-31T03:07:54.310Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:07:54.310Z"}
+[2026-05-31T03:07:54.315Z] [INFO] 创建工艺参数: 测试工艺_1780196874302 (ID: 7) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:07:54.318Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:07:54.318Z"}
+[2026-05-31T03:07:54.322Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:07:54.322Z"}
+[2026-05-31T03:07:54.323Z] [ERROR] 保存快照时发生错误 {"message":"Wrong API use : tried to bind a value of an unknown type (undefined)."}
+[2026-05-31T03:07:54.324Z] [ERROR] 请求错误: POST /api/snapshots {"message":"Wrong API use : tried to bind a value of an unknown type (undefined).","stack":"Error: Wrong API use : tried to bind a value of an unknown type (undefined).\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\routes\\snapshots.js:161:43\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:89:25\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\route.js:149:13)\n    at Route.dispatch (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\route.js:119:3)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:284:15\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at router.handle (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:175:3)","statusCode":500}
+[2026-05-31T03:07:54.328Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:08:46.692Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:08:46.704Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:08:46.724Z] [INFO] 数据库初始化完成
+[2026-05-31T03:08:47.246Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.246Z"}
+[2026-05-31T03:08:47.253Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.253Z"}
+[2026-05-31T03:08:47.256Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.256Z"}
+[2026-05-31T03:08:47.260Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.260Z"}
+[2026-05-31T03:08:47.270Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.270Z"}
+[2026-05-31T03:08:47.275Z] [INFO] 创建工艺参数: 测试工艺_1780196927262 (ID: 8) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:08:47.276Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.276Z"}
+[2026-05-31T03:08:47.279Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.279Z"}
+[2026-05-31T03:08:47.282Z] [INFO] 创建铸件快照 #1 {"name":"测试快照_1780196927278","temperature":280,"cooling_rate":5,"gloss":58.6,"grain_size":3.2,"quality_index":8.1}
+[2026-05-31T03:08:47.283Z] [INFO] 开始分析快照 #1 的光泽特性
+[2026-05-31T03:08:47.286Z] [INFO] 光泽分析完成，ID: 1
+[2026-05-31T03:08:47.287Z] [INFO] 自动光泽分析完成 #1
+[2026-05-31T03:08:47.289Z] [INFO] POST /api/gloss/analyze/1 {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.289Z"}
+[2026-05-31T03:08:47.289Z] [INFO] API调用: 光泽分析快照 #1
+[2026-05-31T03:08:47.290Z] [INFO] 开始分析快照 #1 的光泽特性
+[2026-05-31T03:08:47.291Z] [INFO] 光泽分析完成，ID: 2
+[2026-05-31T03:08:47.294Z] [INFO] GET /api/gloss/curve {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:08:47.294Z"}
+[2026-05-31T03:08:47.295Z] [ERROR] 请求错误: GET /api/gloss/curve {"message":"光泽分析不存在","stack":"Error: 光泽分析不存在\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\routes\\gloss.js:33:21\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:89:25\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\route.js:149:13)\n    at Route.dispatch (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\route.js:119:3)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:284:15\n    at param (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:365:14)\n    at param (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:376:14)\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:421:3)","statusCode":404}
+[2026-05-31T03:08:47.299Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:10:07.322Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:10:07.334Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:10:07.360Z] [INFO] 数据库初始化完成
+[2026-05-31T03:10:07.883Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.883Z"}
+[2026-05-31T03:10:07.890Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.890Z"}
+[2026-05-31T03:10:07.895Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.895Z"}
+[2026-05-31T03:10:07.901Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.901Z"}
+[2026-05-31T03:10:07.914Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.914Z"}
+[2026-05-31T03:10:07.919Z] [INFO] 创建工艺参数: 测试工艺_1780197007903 (ID: 9) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:10:07.921Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.921Z"}
+[2026-05-31T03:10:07.923Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.923Z"}
+[2026-05-31T03:10:07.927Z] [INFO] 创建铸件快照 #2 {"name":"测试快照_1780197007923","temperature":280,"cooling_rate":5,"gloss":58.6,"grain_size":3.2,"quality_index":8.1}
+[2026-05-31T03:10:07.928Z] [INFO] 开始分析快照 #2 的光泽特性
+[2026-05-31T03:10:07.931Z] [INFO] 光泽分析完成，ID: 3
+[2026-05-31T03:10:07.931Z] [INFO] 自动光泽分析完成 #3
+[2026-05-31T03:10:07.933Z] [INFO] POST /api/gloss/analyze/2 {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.933Z"}
+[2026-05-31T03:10:07.934Z] [INFO] API调用: 光泽分析快照 #2
+[2026-05-31T03:10:07.934Z] [INFO] 开始分析快照 #2 的光泽特性
+[2026-05-31T03:10:07.936Z] [INFO] 光泽分析完成，ID: 4
+[2026-05-31T03:10:07.938Z] [INFO] GET /api/gloss/curve {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.938Z"}
+[2026-05-31T03:10:07.940Z] [INFO] POST /api/artifacts/match {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:10:07.940Z"}
+[2026-05-31T03:10:07.941Z] [ERROR] 请求错误: POST /api/artifacts/match {"message":"缺少 gloss_score 或 grain_size 参数","stack":"Error: 缺少 gloss_score 或 grain_size 参数\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\routes\\artifacts.js:78:21\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:89:25\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\route.js:149:13)\n    at Route.dispatch (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\route.js:119:3)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:284:15\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at router.handle (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:175:3)","statusCode":400}
+[2026-05-31T03:10:07.946Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:11:45.268Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:11:45.278Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:11:45.306Z] [INFO] 数据库初始化完成
+[2026-05-31T03:11:45.830Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.830Z"}
+[2026-05-31T03:11:45.835Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.835Z"}
+[2026-05-31T03:11:45.838Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.838Z"}
+[2026-05-31T03:11:45.843Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.843Z"}
+[2026-05-31T03:11:45.854Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.854Z"}
+[2026-05-31T03:11:45.859Z] [INFO] 创建工艺参数: 测试工艺_1780197105846 (ID: 10) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:11:45.862Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.862Z"}
+[2026-05-31T03:11:45.865Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.865Z"}
+[2026-05-31T03:11:45.867Z] [INFO] 创建铸件快照 #3 {"name":"测试快照_1780197105864","temperature":280,"cooling_rate":5,"gloss":58.6,"grain_size":3.2,"quality_index":8.1}
+[2026-05-31T03:11:45.868Z] [INFO] 开始分析快照 #3 的光泽特性
+[2026-05-31T03:11:45.870Z] [INFO] 光泽分析完成，ID: 5
+[2026-05-31T03:11:45.870Z] [INFO] 自动光泽分析完成 #5
+[2026-05-31T03:11:45.872Z] [INFO] POST /api/gloss/analyze/3 {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.872Z"}
+[2026-05-31T03:11:45.872Z] [INFO] API调用: 光泽分析快照 #3
+[2026-05-31T03:11:45.873Z] [INFO] 开始分析快照 #3 的光泽特性
+[2026-05-31T03:11:45.874Z] [INFO] 光泽分析完成，ID: 6
+[2026-05-31T03:11:45.879Z] [INFO] GET /api/gloss/curve {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.879Z"}
+[2026-05-31T03:11:45.882Z] [INFO] POST /api/artifacts/match {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.882Z"}
+[2026-05-31T03:11:45.883Z] [INFO] 匹配古代锡器: 光泽=58.6, 晶粒度=3.2, 模具=vessel
+[2026-05-31T03:11:45.885Z] [INFO] GET /api/gloss {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.885Z"}
+[2026-05-31T03:11:45.886Z] [INFO] GET /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.886Z"}
+[2026-05-31T03:11:45.888Z] [INFO] GET /api/gloss/6 {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:11:45.888Z"}
+[2026-05-31T03:11:45.892Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:13:01.912Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:13:01.919Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:13:01.944Z] [INFO] 数据库初始化完成
+[2026-05-31T03:13:02.468Z] [INFO] GET /api/health {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.468Z"}
+[2026-05-31T03:13:02.474Z] [INFO] GET /api/info {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.474Z"}
+[2026-05-31T03:13:02.479Z] [INFO] GET /api/artifacts {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.479Z"}
+[2026-05-31T03:13:02.484Z] [INFO] GET /api/recipes {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.484Z"}
+[2026-05-31T03:13:02.496Z] [INFO] POST /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.496Z"}
+[2026-05-31T03:13:02.502Z] [INFO] 创建工艺参数: 测试工艺_1780197182486 (ID: 11) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:13:02.504Z] [INFO] GET /api/params {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.504Z"}
+[2026-05-31T03:13:02.506Z] [INFO] POST /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.506Z"}
+[2026-05-31T03:13:02.514Z] [INFO] 创建铸件快照 #4 {"name":"测试快照_1780197182506","temperature":280,"cooling_rate":5,"gloss":58.6,"grain_size":3.2,"quality_index":8.1}
+[2026-05-31T03:13:02.515Z] [INFO] 开始分析快照 #4 的光泽特性
+[2026-05-31T03:13:02.517Z] [INFO] 光泽分析完成，ID: 7
+[2026-05-31T03:13:02.518Z] [INFO] 自动光泽分析完成 #7
+[2026-05-31T03:13:02.520Z] [INFO] POST /api/gloss/analyze/4 {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.520Z"}
+[2026-05-31T03:13:02.521Z] [INFO] API调用: 光泽分析快照 #4
+[2026-05-31T03:13:02.521Z] [INFO] 开始分析快照 #4 的光泽特性
+[2026-05-31T03:13:02.523Z] [INFO] 光泽分析完成，ID: 8
+[2026-05-31T03:13:02.530Z] [INFO] GET /api/gloss/curve {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.530Z"}
+[2026-05-31T03:13:02.532Z] [INFO] POST /api/artifacts/match {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.532Z"}
+[2026-05-31T03:13:02.533Z] [INFO] 匹配古代锡器: 光泽=58.6, 晶粒度=3.2, 模具=vessel
+[2026-05-31T03:13:02.535Z] [INFO] GET /api/gloss {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.535Z"}
+[2026-05-31T03:13:02.537Z] [INFO] GET /api/snapshots {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.537Z"}
+[2026-05-31T03:13:02.539Z] [INFO] GET /api/gloss/8 {"ip":"::ffff:127.0.0.1","timestamp":"2026-05-31T03:13:02.539Z"}
+[2026-05-31T03:13:02.545Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:13:19.127Z] [INFO] ============================================================
+[2026-05-31T03:13:19.129Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T03:13:19.130Z] [INFO] ============================================================
+[2026-05-31T03:13:19.130Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:13:19.139Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:13:19.161Z] [INFO] 数据库初始化完成
+[2026-05-31T03:13:19.165Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T03:13:19.165Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T03:13:19.166Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T03:13:19.167Z] [INFO] ============================================================
+[2026-05-31T03:13:33.885Z] [INFO] GET / {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.885Z"}
+[2026-05-31T03:13:33.903Z] [INFO] GET /src/utils/constants.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.903Z"}
+[2026-05-31T03:13:33.905Z] [ERROR] 请求错误: GET /src/utils/constants.js {"message":"未找到资源: GET /src/utils/constants.js","stack":"Error: 未找到资源: GET /src/utils/constants.js\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:13:33.910Z] [INFO] GET /src/modules/metallurgy.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.910Z"}
+[2026-05-31T03:13:33.911Z] [INFO] GET /src/modules/particleSystem.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.911Z"}
+[2026-05-31T03:13:33.912Z] [INFO] GET /src/modules/renderer.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.912Z"}
+[2026-05-31T03:13:33.913Z] [INFO] GET /src/modules/stateMachine.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.913Z"}
+[2026-05-31T03:13:33.914Z] [INFO] GET /src/modules/charts.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.914Z"}
+[2026-05-31T03:13:33.915Z] [INFO] GET /src/services/api.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.915Z"}
+[2026-05-31T03:13:33.915Z] [ERROR] 请求错误: GET /src/modules/metallurgy.js {"message":"未找到资源: GET /src/modules/metallurgy.js","stack":"Error: 未找到资源: GET /src/modules/metallurgy.js\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:13:33.916Z] [ERROR] 请求错误: GET /src/modules/particleSystem.js {"message":"未找到资源: GET /src/modules/particleSystem.js","stack":"Error: 未找到资源: GET /src/modules/particleSystem.js\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:13:33.917Z] [ERROR] 请求错误: GET /src/modules/renderer.js {"message":"未找到资源: GET /src/modules/renderer.js","stack":"Error: 未找到资源: GET /src/modules/renderer.js\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:13:33.918Z] [ERROR] 请求错误: GET /src/modules/stateMachine.js {"message":"未找到资源: GET /src/modules/stateMachine.js","stack":"Error: 未找到资源: GET /src/modules/stateMachine.js\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:13:33.919Z] [ERROR] 请求错误: GET /src/modules/charts.js {"message":"未找到资源: GET /src/modules/charts.js","stack":"Error: 未找到资源: GET /src/modules/charts.js\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:13:33.920Z] [ERROR] 请求错误: GET /src/services/api.js {"message":"未找到资源: GET /src/services/api.js","stack":"Error: 未找到资源: GET /src/services/api.js\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:13:33.954Z] [INFO] GET /@vite/client {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:13:33.954Z"}
+[2026-05-31T03:13:33.955Z] [ERROR] 请求错误: GET /@vite/client {"message":"未找到资源: GET /@vite/client","stack":"Error: 未找到资源: GET /@vite/client\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:15:58.448Z] [INFO] ============================================================
+[2026-05-31T03:15:58.450Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T03:15:58.450Z] [INFO] ============================================================
+[2026-05-31T03:15:58.453Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:15:58.463Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:15:58.484Z] [INFO] 数据库初始化完成
+[2026-05-31T03:15:58.491Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T03:15:58.492Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T03:15:58.492Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T03:15:58.493Z] [INFO] ============================================================
+[2026-05-31T03:16:10.459Z] [INFO] GET / {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.459Z"}
+[2026-05-31T03:16:10.540Z] [INFO] GET /src/utils/constants.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.540Z"}
+[2026-05-31T03:16:10.541Z] [INFO] GET /src/modules/metallurgy.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.541Z"}
+[2026-05-31T03:16:10.543Z] [INFO] GET /src/modules/particleSystem.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.543Z"}
+[2026-05-31T03:16:10.544Z] [INFO] GET /src/modules/renderer.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.544Z"}
+[2026-05-31T03:16:10.544Z] [INFO] GET /src/modules/stateMachine.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.544Z"}
+[2026-05-31T03:16:10.545Z] [INFO] GET /src/modules/charts.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.545Z"}
+[2026-05-31T03:16:10.549Z] [INFO] GET /src/services/api.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.549Z"}
+[2026-05-31T03:16:10.578Z] [INFO] GET /@vite/client {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:16:10.578Z"}
+[2026-05-31T03:16:10.579Z] [ERROR] 请求错误: GET /@vite/client {"message":"未找到资源: GET /@vite/client","stack":"Error: 未找到资源: GET /@vite/client\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:17:58.836Z] [INFO] ============================================================
+[2026-05-31T03:17:58.838Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T03:17:58.838Z] [INFO] ============================================================
+[2026-05-31T03:17:58.839Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:17:58.847Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:17:58.869Z] [INFO] 数据库初始化完成
+[2026-05-31T03:17:58.873Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T03:17:58.874Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T03:17:58.874Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T03:17:58.878Z] [INFO] ============================================================
+[2026-05-31T03:18:06.140Z] [INFO] GET / {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.140Z"}
+[2026-05-31T03:18:06.197Z] [INFO] GET /src/utils/constants.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.197Z"}
+[2026-05-31T03:18:06.198Z] [INFO] GET /src/modules/metallurgy.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.198Z"}
+[2026-05-31T03:18:06.199Z] [INFO] GET /src/modules/particleSystem.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.199Z"}
+[2026-05-31T03:18:06.201Z] [INFO] GET /src/modules/renderer.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.201Z"}
+[2026-05-31T03:18:06.202Z] [INFO] GET /src/modules/stateMachine.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.202Z"}
+[2026-05-31T03:18:06.202Z] [INFO] GET /src/modules/charts.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.202Z"}
+[2026-05-31T03:18:06.205Z] [INFO] GET /src/services/api.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.205Z"}
+[2026-05-31T03:18:06.287Z] [INFO] GET /@vite/client {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:18:06.287Z"}
+[2026-05-31T03:18:06.288Z] [ERROR] 请求错误: GET /@vite/client {"message":"未找到资源: GET /@vite/client","stack":"Error: 未找到资源: GET /@vite/client\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:20:29.259Z] [INFO] GET / {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.259Z"}
+[2026-05-31T03:20:29.272Z] [INFO] GET /src/utils/constants.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.272Z"}
+[2026-05-31T03:20:29.273Z] [INFO] GET /src/modules/metallurgy.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.273Z"}
+[2026-05-31T03:20:29.274Z] [INFO] GET /src/modules/particleSystem.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.274Z"}
+[2026-05-31T03:20:29.281Z] [INFO] GET /src/modules/renderer.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.281Z"}
+[2026-05-31T03:20:29.282Z] [INFO] GET /src/modules/stateMachine.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.282Z"}
+[2026-05-31T03:20:29.283Z] [INFO] GET /src/modules/charts.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.283Z"}
+[2026-05-31T03:20:29.288Z] [INFO] GET /src/services/api.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.288Z"}
+[2026-05-31T03:20:29.311Z] [INFO] GET /@vite/client {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:29.311Z"}
+[2026-05-31T03:20:29.313Z] [ERROR] 请求错误: GET /@vite/client {"message":"未找到资源: GET /@vite/client","stack":"Error: 未找到资源: GET /@vite/client\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:20:44.985Z] [INFO] GET / {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:44.985Z"}
+[2026-05-31T03:20:45.043Z] [INFO] GET /src/utils/constants.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:45.043Z"}
+[2026-05-31T03:20:45.044Z] [INFO] GET /src/modules/metallurgy.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:45.044Z"}
+[2026-05-31T03:20:45.045Z] [INFO] GET /src/modules/particleSystem.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:45.045Z"}
+[2026-05-31T03:20:45.046Z] [INFO] GET /src/modules/renderer.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:45.046Z"}
+[2026-05-31T03:20:45.047Z] [INFO] GET /src/modules/stateMachine.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:45.047Z"}
+[2026-05-31T03:20:45.048Z] [INFO] GET /src/modules/charts.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:45.048Z"}
+[2026-05-31T03:20:45.050Z] [INFO] GET /src/services/api.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:45.050Z"}
+[2026-05-31T03:20:45.111Z] [INFO] GET /@vite/client {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:20:45.111Z"}
+[2026-05-31T03:20:45.112Z] [ERROR] 请求错误: GET /@vite/client {"message":"未找到资源: GET /@vite/client","stack":"Error: 未找到资源: GET /@vite/client\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:21:45.765Z] [INFO] 收到SIGINT信号，正在优雅关闭...
+[2026-05-31T03:21:45.765Z] [INFO] 开始优雅关闭，信号: SIGINT
+[2026-05-31T03:21:45.767Z] [INFO] 数据库连接已关闭
+[2026-05-31T03:21:45.767Z] [INFO] 数据库已安全关闭
+[2026-05-31T03:22:23.152Z] [INFO] ============================================================
+[2026-05-31T03:22:23.154Z] [INFO] 古代锡器铸造模拟系统启动中...
+[2026-05-31T03:22:23.154Z] [INFO] ============================================================
+[2026-05-31T03:22:23.154Z] [INFO] 初始化数据库连接...
+[2026-05-31T03:22:23.162Z] [INFO] 加载现有数据库: D:\SOLO\5月31日\AI_solo_coder_task_Y_314\data\casting.db
+[2026-05-31T03:22:23.184Z] [INFO] 数据库初始化完成
+[2026-05-31T03:22:23.188Z] [INFO] 服务器已启动: http://localhost:3005
+[2026-05-31T03:22:23.188Z] [INFO] API文档: http://localhost:3005/api/info
+[2026-05-31T03:22:23.189Z] [INFO] 健康检查: http://localhost:3005/api/health
+[2026-05-31T03:22:23.189Z] [INFO] ============================================================
+[2026-05-31T03:22:38.125Z] [INFO] GET / {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.125Z"}
+[2026-05-31T03:22:38.198Z] [INFO] GET /src/utils/constants.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.198Z"}
+[2026-05-31T03:22:38.200Z] [INFO] GET /src/modules/metallurgy.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.200Z"}
+[2026-05-31T03:22:38.201Z] [INFO] GET /src/modules/particleSystem.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.201Z"}
+[2026-05-31T03:22:38.202Z] [INFO] GET /src/modules/renderer.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.202Z"}
+[2026-05-31T03:22:38.205Z] [INFO] GET /src/modules/stateMachine.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.205Z"}
+[2026-05-31T03:22:38.208Z] [INFO] GET /src/modules/charts.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.207Z"}
+[2026-05-31T03:22:38.214Z] [INFO] GET /src/services/api.js {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.214Z"}
+[2026-05-31T03:22:38.325Z] [INFO] GET /api/recipes {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.325Z"}
+[2026-05-31T03:22:38.329Z] [INFO] GET /api/health {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.329Z"}
+[2026-05-31T03:22:38.330Z] [INFO] GET /api/snapshots {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.330Z"}
+[2026-05-31T03:22:38.347Z] [INFO] GET /@vite/client {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:22:38.347Z"}
+[2026-05-31T03:22:38.349Z] [ERROR] 请求错误: GET /@vite/client {"message":"未找到资源: GET /@vite/client","stack":"Error: 未找到资源: GET /@vite/client\n    at notFoundHandler (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\server\\middleware\\index.js:22:17)\n    at Layer.handle [as handle_request] (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\layer.js:95:5)\n    at trim_prefix (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:328:13)\n    at D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:286:9\n    at router.process_params (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:346:12)\n    at next (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\express\\lib\\router\\index.js:280:10)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\serve-static\\index.js:121:7)\n    at SendStream.emit (node:events:509:28)\n    at SendStream.error (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:270:17)\n    at SendStream.onStatError (D:\\SOLO\\5月31日\\AI_solo_coder_task_Y_314\\node_modules\\send\\index.js:417:12)","statusCode":404}
+[2026-05-31T03:23:00.790Z] [INFO] POST /api/params {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:23:00.790Z"}
+[2026-05-31T03:23:00.797Z] [INFO] 创建工艺参数: 工艺_1780197780780 (ID: 12) {"temperature":280,"cooling_rate":5,"mold_type":"vessel"}
+[2026-05-31T03:24:10.495Z] [INFO] POST /api/snapshots {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:24:10.495Z"}
+[2026-05-31T03:24:10.497Z] [INFO] 创建铸件快照 #5 {"name":"快照_1780197850495","temperature":280,"cooling_rate":5,"gloss":52.6,"grain_size":8.77,"quality_index":8}
+[2026-05-31T03:24:10.498Z] [INFO] 开始分析快照 #5 的光泽特性
+[2026-05-31T03:24:10.500Z] [INFO] 光泽分析完成，ID: 9
+[2026-05-31T03:24:10.501Z] [INFO] 自动光泽分析完成 #9
+[2026-05-31T03:24:10.507Z] [INFO] GET /api/snapshots {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:24:10.507Z"}
+[2026-05-31T03:24:17.450Z] [INFO] POST /api/gloss/analyze/5 {"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36","timestamp":"2026-05-31T03:24:17.450Z"}
+[2026-05-31T03:24:17.451Z] [INFO] API调用: 光泽分析快照 #5
+[2026-05-31T03:24:17.451Z] [INFO] 开始分析快照 #5 的光泽特性
+[2026-05-31T03:24:17.453Z] [INFO] 光泽分析完成，ID: 10

@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>古代锡器铸造模拟 - 工程化版</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'SimSun', 'STSong', serif;
+    background: #1a1008;
+    color: #e8d5b0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+.app-header {
+    text-align: center;
+    padding: 16px 0 8px;
+    background: linear-gradient(180deg, #2a1a0a 0%, transparent 100%);
+}
+.app-header h1 {
+    font-size: 28px;
+    letter-spacing: 8px;
+    color: #f0c860;
+    text-shadow: 0 0 12px rgba(240,200,96,0.4);
+}
+.app-header p { font-size: 13px; color: #a08050; margin-top: 4px; }
+.main-layout {
+    display: flex;
+    gap: 16px;
+    padding: 12px 20px;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+.left-panel {
+    width: 340px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.center-panel {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.right-panel {
+    width: 380px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.canvas-panel {
+    flex: 1;
+    min-width: 0;
+}
+.canvas-panel canvas {
+    width: 100%;
+    border: 2px solid #5a4020;
+    border-radius: 8px;
+    background: #0d0804;
+    display: block;
+}
+.card {
+    background: linear-gradient(135deg, #2a1a0a 0%, #1a1008 100%);
+    border: 1px solid #5a4020;
+    border-radius: 8px;
+    padding: 14px;
+}
+.card h3 {
+    font-size: 15px;
+    color: #f0c860;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #3a2a10;
+}
+.control-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+.control-row label {
+    font-size: 13px;
+    color: #c0a070;
+}
+.control-row .value {
+    font-size: 14px;
+    color: #f0c860;
+    font-weight: bold;
+    min-width: 70px;
+    text-align: right;
+}
+input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 3px;
+    background: #3a2a10;
+    outline: none;
+    margin: 4px 0 10px;
+}
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #f0c860;
+    cursor: pointer;
+    box-shadow: 0 0 6px rgba(240,200,96,0.5);
+}
+select {
+    width: 100%;
+    padding: 6px 10px;
+    background: #1a1008;
+    color: #e8d5b0;
+    border: 1px solid #5a4020;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-bottom: 8px;
+    font-family: inherit;
+}
+input[type="text"] {
+    width: 100%;
+    padding: 6px 10px;
+    background: #1a1008;
+    color: #e8d5b0;
+    border: 1px solid #5a4020;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-bottom: 8px;
+    font-family: inherit;
+}
+.btn {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid #8a6a30;
+    background: linear-gradient(180deg, #5a3a10 0%, #3a2a10 100%);
+    color: #f0c860;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: inherit;
+    letter-spacing: 2px;
+}
+.btn:hover {
+    background: linear-gradient(180deg, #7a5a20 0%, #5a3a10 100%);
+    box-shadow: 0 0 8px rgba(240,200,96,0.3);
+}
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+.btn-sm {
+    font-size: 12px;
+    padding: 5px 12px;
+    letter-spacing: 1px;
+}
+.btn-row { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.result-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+.result-item {
+    background: #1a1008;
+    border: 1px solid #3a2a10;
+    border-radius: 6px;
+    padding: 8px;
+    text-align: center;
+}
+.result-item .label { font-size: 11px; color: #806040; }
+.result-item .val { font-size: 18px; color: #f0c860; font-weight: bold; margin-top: 2px; }
+.result-item .val.good { color: #60d060; }
+.result-item .val.ok { color: #e0c040; }
+.result-item .val.bad { color: #e06040; }
+.micro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 4px;
+    margin-top: 6px;
+}
+.micro-grid .result-item { padding: 4px; }
+.micro-grid .result-item .label { font-size: 10px; }
+.micro-grid .result-item .val { font-size: 13px; }
+.section-header {
+    font-size: 13px;
+    color: #806040;
+    margin: 10px 0 6px;
+    padding-top: 8px;
+    border-top: 1px solid #3a2a10;
+}
+.chart-container {
+    width: 100%;
+    background: rgba(10,6,4,0.6);
+    border: 1px solid #3a2a10;
+    border-radius: 6px;
+    padding: 6px;
+    margin-bottom: 10px;
+}
+.chart-container canvas {
+    width: 100%;
+    height: 130px;
+    display: block;
+    border-radius: 4px;
+}
+.chart-title {
+    font-size: 12px;
+    color: #a08050;
+    margin-bottom: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.chart-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 6px;
+}
+.chart-tab {
+    font-size: 11px;
+    padding: 4px 10px;
+    background: #1a1008;
+    border: 1px solid #3a2a10;
+    border-radius: 4px;
+    color: #806040;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.chart-tab:hover {
+    background: #2a1a0a;
+    color: #c0a070;
+}
+.chart-tab.active {
+    background: #5a4020;
+    color: #f0c860;
+    border-color: #8a6a30;
+}
+.snapshot-list {
+    max-height: 160px;
+    overflow-y: auto;
+    font-size: 12px;
+}
+.snapshot-item {
+    padding: 6px 8px;
+    border-bottom: 1px solid #2a1a0a;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+.snapshot-item:hover { background: #2a1a0a; }
+.snapshot-item .sn-name { color: #c0a070; font-weight: bold; }
+.snapshot-item .sn-info { color: #806040; font-size: 11px; margin-top: 2px; }
+.artifact-list {
+    max-height: 140px;
+    overflow-y: auto;
+    font-size: 12px;
+}
+.artifact-item {
+    padding: 6px 8px;
+    border-bottom: 1px solid #2a1a0a;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+.artifact-item:hover { background: #2a1a0a; }
+.artifact-item .art-name { color: #f0c860; font-weight: bold; }
+.artifact-item .art-dynasty { color: #a08050; font-size: 11px; }
+.artifact-item .art-info { color: #806040; font-size: 10px; margin-top: 2px; }
+.status-bar {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    color: #a08050;
+    min-height: 36px;
+    background: rgba(26,16,8,0.6);
+    border: 1px solid #3a2a10;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+.status-bar.pouring { color: #ff6030; animation: pulse 1s infinite; }
+.status-bar.cooling { color: #60a0ff; animation: pulse 1.5s infinite; }
+.status-bar.done { color: #60d060; }
+.status-bar.error { color: #ff4040; }
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+.match-score {
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-left: 6px;
+}
+.match-high { background: rgba(96,208,96,0.2); color: #60d060; }
+.match-med { background: rgba(224,192,64,0.2); color: #e0c040; }
+.match-low { background: rgba(224,96,64,0.2); color: #e06040; }
+.quality-bar {
+    height: 6px;
+    background: #1a1008;
+    border-radius: 3px;
+    margin-top: 6px;
+    overflow: hidden;
+}
+.quality-bar-fill {
+    height: 100%;
+    transition: width 0.3s ease;
+    border-radius: 3px;
+}
+.analysis-note {
+    font-size: 11px;
+    color: #a08050;
+    padding: 6px 8px;
+    background: rgba(26,16,8,0.5);
+    border-radius: 4px;
+    margin-top: 6px;
+    border-left: 3px solid #8a6a30;
+}
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #1a1008;
+}
+::-webkit-scrollbar-thumb {
+    background: #5a4020;
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #8a6a30;
+}
+</style>
+</head>
+<body>
+
+<div class="app-header">
+    <h1>古代锡器铸造模拟</h1>
+    <p>工程化版本 · 古代金属工艺框架 · 实时熔锡浇铸与凝固可视化</p>
+</div>
+
+<div class="main-layout">
+    <div class="left-panel">
+        <div class="card">
+            <h3>工艺参数设置</h3>
+            <div class="control-row">
+                <label>浇铸温度</label>
+                <span class="value" id="tempVal">280°C</span>
+            </div>
+            <input type="range" id="tempSlider" min="232" max="500" value="280" step="1">
+            
+            <div class="control-row">
+                <label>冷却速率</label>
+                <span class="value" id="coolVal">5°C/s</span>
+            </div>
+            <input type="range" id="coolSlider" min="1" max="30" value="5" step="0.5">
+            
+            <div class="control-row">
+                <label>模具类型</label>
+            </div>
+            <select id="moldSelect">
+                <option value="vessel">鼎形器 (商代礼器)</option>
+                <option value="cup">杯形器 (酒器)</option>
+                <option value="bowl">碗形器 (食器)</option>
+                <option value="plate">盘形器 (水器)</option>
+            </select>
+            
+            <div class="control-row">
+                <label>工艺配方</label>
+            </div>
+            <select id="recipeSelect">
+                <option value="">—— 选择历史工艺配方 ——</option>
+            </select>
+            
+            <div class="control-row">
+                <label>工艺名称</label>
+            </div>
+            <input type="text" id="processName" placeholder="为本次工艺命名...">
+        </div>
+
+        <div class="card">
+            <h3>浇铸控制</h3>
+            <div class="btn-row">
+                <button class="btn" id="btnStart" onclick="startCasting()">开始浇铸</button>
+                <button class="btn" id="btnReset" onclick="resetCasting()" disabled>重置</button>
+            </div>
+            <div class="btn-row">
+                <button class="btn btn-sm" id="btnSave" onclick="saveSnapshot()" disabled>保存快照</button>
+                <button class="btn btn-sm" id="btnAnalyze" onclick="analyzeGloss()" disabled>光泽分析</button>
+            </div>
+            <div class="btn-row">
+                <button class="btn btn-sm" id="btnMatch" onclick="matchArtifact()" disabled>匹配文物</button>
+                <button class="btn btn-sm" id="btnLoadArtifacts" onclick="loadArtifacts()">加载文物</button>
+            </div>
+            <div id="statusBar" class="status-bar">就绪 — 设定参数后点击「开始浇铸」</div>
+        </div>
+
+        <div class="card">
+            <h3>铸件结果</h3>
+            <div class="result-grid">
+                <div class="result-item">
+                    <div class="label">完整性</div>
+                    <div class="val" id="resIntegrity">—</div>
+                    <div class="quality-bar"><div class="quality-bar-fill" id="barIntegrity" style="width:0%"></div></div>
+                </div>
+                <div class="result-item">
+                    <div class="label">表面光泽</div>
+                    <div class="val" id="resGloss">—</div>
+                    <div class="quality-bar"><div class="quality-bar-fill" id="barGloss" style="width:0%"></div></div>
+                </div>
+                <div class="result-item">
+                    <div class="label">收缩率</div>
+                    <div class="val" id="resShrinkage">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">晶粒度</div>
+                    <div class="val" id="resGrain">—</div>
+                </div>
+            </div>
+            
+            <div class="section-header">凝固与晶粒组织</div>
+            <div class="micro-grid">
+                <div class="result-item">
+                    <div class="label">凝固时间</div>
+                    <div class="val" id="resSolidTime">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">枝晶臂距</div>
+                    <div class="val" id="resDendrite">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">二次DAS</div>
+                    <div class="val" id="resSecondaryDAS">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">形核率</div>
+                    <div class="val" id="resNucleation">—</div>
+                </div>
+            </div>
+            
+            <div class="section-header">流动与表面质量</div>
+            <div class="micro-grid">
+                <div class="result-item">
+                    <div class="label">流动性</div>
+                    <div class="val" id="resFluidity">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">充型率</div>
+                    <div class="val" id="resFill">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">粗糙度</div>
+                    <div class="val" id="resRoughness">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">氧化层</div>
+                    <div class="val" id="resOxide">—</div>
+                </div>
+            </div>
+            
+            <div class="section-header">其他参数</div>
+            <div class="micro-grid">
+                <div class="result-item">
+                    <div class="label">孔隙率</div>
+                    <div class="val" id="resPorosity">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">粘度</div>
+                    <div class="val" id="resViscosity">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">生长速率</div>
+                    <div class="val" id="resGrowth">—</div>
+                </div>
+                <div class="result-item">
+                    <div class="label">品质指数</div>
+                    <div class="val" id="resQuality">—</div>
+                </div>
+            </div>
+
+            <div id="analysisNoteContainer"></div>
+        </div>
+    </div>
+
+    <div class="center-panel">
+        <div class="canvas-panel">
+            <canvas id="mainCanvas" width="900" height="620"></canvas>
+        </div>
+    </div>
+
+    <div class="right-panel">
+        <div class="card">
+            <h3>实时冷却曲线</h3>
+            <div class="chart-tabs">
+                <div class="chart-tab active" data-chart="cooling" onclick="switchChart('cooling')">冷却曲线</div>
+                <div class="chart-tab" data-chart="gloss" onclick="switchChart('gloss')">光泽曲线</div>
+                <div class="chart-tab" data-chart="grain" onclick="switchChart('grain')">晶粒曲线</div>
+            </div>
+            <div class="chart-container">
+                <canvas id="chart1" width="340" height="130"></canvas>
+            </div>
+
+            <h3 style="margin-top: 12px;">温度-光泽映射</h3>
+            <div class="chart-tabs">
+                <div class="chart-tab active" data-chart2="glosstemp" onclick="switchChart2('glosstemp')">温度-光泽图</div>
+                <div class="chart-tab" data-chart2="surface3d" onclick="switchChart2('surface3d')">3D光泽面</div>
+            </div>
+            <div class="chart-container">
+                <canvas id="chart2" width="340" height="130"></canvas>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>古代锡器文物库</h3>
+            <div class="artifact-list" id="artifactList">
+                <div style="color:#806040;font-size:12px;text-align:center;padding:12px;">点击「加载文物」查看数据库</div>
+            </div>
+            <div class="btn-row" style="margin-top: 6px;">
+                <button class="btn btn-sm" onclick="loadArtifacts()">刷新文物库</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>历史快照</h3>
+            <div class="snapshot-list" id="snapshotList">
+                <div style="color:#806040;font-size:12px;text-align:center;padding:12px;">暂无快照</div>
+            </div>
+            <div class="btn-row" style="margin-top: 6px;">
+                <button class="btn btn-sm" onclick="loadSnapshots()">刷新列表</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>光泽分析报告</h3>
+            <div id="glossAnalysisResult" style="font-size: 12px; color: #806040;">
+                完成浇铸并保存快照后可执行光泽分析
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="/src/utils/constants.js"></script>
+<script src="/src/modules/metallurgy.js"></script>
+<script src="/src/modules/particleSystem.js"></script>
+<script src="/src/modules/renderer.js"></script>
+<script src="/src/modules/stateMachine.js"></script>
+<script src="/src/modules/charts.js"></script>
+<script src="/src/services/api.js"></script>
+
+<script>
+const mainCanvas = document.getElementById('mainCanvas');
+const tempSlider = document.getElementById('tempSlider');
+const coolSlider = document.getElementById('coolSlider');
+const moldSelect = document.getElementById('moldSelect');
+const recipeSelect = document.getElementById('recipeSelect');
+const processName = document.getElementById('processName');
+const statusBar = document.getElementById('statusBar');
+const tempVal = document.getElementById('tempVal');
+const coolVal = document.getElementById('coolVal');
+
+let stateMachine;
+let particleSystem;
+let renderer;
+let coolingChart;
+let glossChart;
+let grainChart;
+let glossTempChart;
+let surface3DChart;
+let currentChartType = 'cooling';
+let currentChart2Type = 'glosstemp';
+let animationId;
+let lastTime = 0;
+let currentSnapshotId = null;
+let artifacts = [];
+let recipes = [];
+
+function init() {
+    particleSystem = new ParticleSystem(mainCanvas);
+    renderer = new CanvasRenderer(mainCanvas, particleSystem);
+    stateMachine = new CastingStateMachine();
+    
+    coolingChart = new ChartRenderer(document.getElementById('chart1'));
+    glossChart = new ChartRenderer(document.getElementById('chart1'));
+    grainChart = new ChartRenderer(document.getElementById('chart1'));
+    glossTempChart = new ChartRenderer(document.getElementById('chart2'));
+    surface3DChart = new ChartRenderer(document.getElementById('chart2'));
+
+    tempSlider.addEventListener('input', () => {
+        tempVal.textContent = tempSlider.value + '°C';
+        stateMachine.temperature = parseInt(tempSlider.value);
+    });
+    coolSlider.addEventListener('input', () => {
+        coolVal.textContent = coolSlider.value + '°C/s';
+        stateMachine.coolingRate = parseFloat(coolSlider.value);
+    });
+    moldSelect.addEventListener('change', () => {
+        stateMachine.moldType = moldSelect.value;
+        drawIdle();
+    });
+    recipeSelect.addEventListener('change', () => {
+        if (recipeSelect.value) {
+            const recipe = recipes.find(r => r.id === parseInt(recipeSelect.value));
+            if (recipe) {
+                tempSlider.value = recipe.temperature;
+                coolSlider.value = recipe.cooling_rate;
+                moldSelect.value = recipe.mold_type;
+                tempVal.textContent = recipe.temperature + '°C';
+                coolVal.textContent = recipe.cooling_rate + '°C/s';
+                processName.value = recipe.name + ' (参考)';
+                stateMachine.temperature = recipe.temperature;
+                stateMachine.coolingRate = recipe.cooling_rate;
+                stateMachine.moldType = recipe.mold_type;
+                drawIdle();
+            }
+        }
+    });
+
+    loadSnapshots();
+    loadRecipes();
+    checkServerHealth();
+    drawIdle();
+    requestAnimationFrame(animate);
+}
+
+function checkServerHealth() {
+    apiService.getHealth()
+        .then(r => {
+            statusBar.textContent = `后端服务已就绪 · 数据库: ${r.data.database} · 版本: ${r.data.version}`;
+        })
+        .catch(e => {
+            statusBar.textContent = '后端服务未响应，请检查服务器是否启动';
+            statusBar.className = 'status-bar error';
+        });
+}
+
+function loadRecipes() {
+    apiService.getRecipes()
+        .then(r => {
+            recipes = r.data || [];
+            recipeSelect.innerHTML = '<option value="">—— 选择历史工艺配方 ——</option>';
+            recipes.forEach(recipe => {
+                const option = document.createElement('option');
+                option.value = recipe.id;
+                option.textContent = `${recipe.name} · ${recipe.dynasty || '未知'} · ${recipe.temperature}°C/${recipe.cooling_rate}°C/s`;
+                recipeSelect.appendChild(option);
+            });
+        })
+        .catch(e => console.log('加载配方失败'));
+}
+
+function loadArtifacts() {
+    const list = document.getElementById('artifactList');
+    list.innerHTML = '<div style="color:#a08050;text-align:center;padding:12px;">加载中...</div>';
+    
+    apiService.getArtifacts()
+        .then(r => {
+            artifacts = r.data || [];
+            if (artifacts.length === 0) {
+                list.innerHTML = '<div style="color:#806040;font-size:12px;text-align:center;padding:12px;">文物库为空</div>';
+                return;
+            }
+            list.innerHTML = '';
+            artifacts.forEach(art => {
+                const div = document.createElement('div');
+                div.className = 'artifact-item';
+                div.onclick = () => showArtifactDetail(art);
+                const glossDisplay = art.gloss_measured ? `光泽: ${art.gloss_measured.toFixed(0)}` : '光泽: 未知';
+                const grainDisplay = art.grain_size_estimated ? `晶粒: ${art.grain_size_estimated.toFixed(1)}μm` : '';
+                div.innerHTML = `
+                    <div><span class="art-name">${art.name}</span><span class="art-dynasty"> · ${art.dynasty || '未知'}</span></div>
+                    <div class="art-info">${art.shape || ''} · ${glossDisplay} · ${grainDisplay}</div>
+                `;
+                list.appendChild(div);
+            });
+        })
+        .catch(e => {
+            list.innerHTML = '<div style="color:#e06040;font-size:12px;text-align:center;padding:12px;">加载文物失败</div>';
+        });
+}
+
+function showArtifactDetail(art) {
+    const msg = `${art.name} (${art.dynasty || '未知'})\n`
+        + `${art.description || '无描述'}\n\n`
+        + `材质: ${art.material || '锡青铜'}\n`
+        + `器型: ${art.shape || '未知'}\n`
+        + `尺寸: ${art.dimensions || '未知'}\n`
+        + `重量: ${art.weight || '未知'}g\n`
+        + `测得光泽: ${art.gloss_measured ? art.gloss_measured.toFixed(1) : '未知'}\n`
+        + `估计晶粒度: ${art.grain_size_estimated ? art.grain_size_estimated.toFixed(1) + 'μm' : '未知'}\n`
+        + `出处: ${art.provenance || '未知'}`;
+    alert(msg);
+}
+
+function startCasting() {
+    if (stateMachine.isActive()) return;
+    
+    const temperature = parseInt(tempSlider.value);
+    const coolingRate = parseFloat(coolSlider.value);
+    const moldType = moldSelect.value;
+    
+    stateMachine.start(temperature, coolingRate, moldType);
+    
+    document.getElementById('btnStart').disabled = true;
+    document.getElementById('btnReset').disabled = false;
+    document.getElementById('btnSave').disabled = true;
+    document.getElementById('btnAnalyze').disabled = true;
+    document.getElementById('btnMatch').disabled = true;
+    
+    updateStatus('正在浇铸熔锡...', 'pouring');
+    
+    apiService.saveProcessParams({
+        name: processName.value || `工艺_${Date.now()}`,
+        temperature,
+        cooling_rate: coolingRate,
+        mold_type: moldType,
+        notes: `模具: ${MoldDefinitions[moldType]?.name || moldType}`
+    }).catch(e => console.log('保存参数失败'));
+}
+
+function resetCasting() {
+    cancelAnimationFrame(animationId);
+    stateMachine.reset();
+    particleSystem.clear();
+    currentSnapshotId = null;
+    
+    document.getElementById('btnStart').disabled = false;
+    document.getElementById('btnReset').disabled = true;
+    document.getElementById('btnSave').disabled = true;
+    document.getElementById('btnAnalyze').disabled = true;
+    document.getElementById('btnMatch').disabled = true;
+    
+    clearResults();
+    clearCharts();
+    updateStatus('就绪 — 设定参数后点击「开始浇铸」', '');
+    drawIdle();
+    requestAnimationFrame(animate);
+}
+
+function saveSnapshot() {
+    if (!stateMachine.isDone()) return;
+    
+    const data = stateMachine.exportForDatabase();
+    if (!data) return;
+    
+    apiService.saveSnapshot({
+        name: processName.value || `快照_${Date.now()}`,
+        temperature: data.temperature,
+        cooling_rate: data.cooling_rate,
+        mold_type: data.mold_type,
+        cooling_gloss_map: data.cooling_gloss_map,
+        cooling_grain_map: data.cooling_grain_map,
+        solidification_time: data.solidification_time,
+        solidus_temp: data.solidus_temp,
+        cooling_curve_data: data.cooling_curve_data,
+        grain_size: data.grain_size,
+        dendrite_arm_spacing: data.dendrite_arm_spacing,
+        secondary_das: data.secondary_das,
+        nucleation_rate: data.nucleation_rate,
+        growth_rate: data.growth_rate,
+        fluidity_index: data.fluidity_index,
+        viscosity: data.viscosity,
+        max_fill_level: data.max_fill_level,
+        critical_fill_temp: data.critical_fill_temp,
+        gloss: data.gloss,
+        roughness: data.roughness,
+        oxide_thickness: data.oxide_thickness,
+        shrinkage: data.shrinkage,
+        porosity: data.porosity,
+        integrity_score: data.integrity_score,
+        quality_index: data.quality_index,
+        reflectivity: data.reflectivity
+    }).then(r => {
+        currentSnapshotId = r.data.id;
+        updateStatus(`快照已保存 (ID: ${r.data.id})，可执行光泽分析`, 'done');
+        document.getElementById('btnAnalyze').disabled = false;
+        document.getElementById('btnMatch').disabled = false;
+        loadSnapshots();
+    }).catch(e => {
+        updateStatus('快照保存失败: ' + e.message, 'error');
+    });
+}
+
+function analyzeGloss() {
+    if (!currentSnapshotId) return;
+    
+    const data = stateMachine.exportForDatabase();
+    apiService.analyzeGloss(currentSnapshotId, data)
+        .then(r => {
+            displayGlossAnalysis(r.data);
+            updateStatus(`光泽分析完成，评级: ${r.data.quality_rating || '未评级'}`, 'done');
+        })
+        .catch(e => {
+            updateStatus('光泽分析失败: ' + e.message, 'error');
+        });
+}
+
+function displayGlossAnalysis(analysis) {
+    const container = document.getElementById('glossAnalysisResult');
+    const notes = analysis.analysis_notes || [];
+    const notesHtml = notes.map(n => `<div class="analysis-note">· ${n}</div>`).join('');
+    
+    container.innerHTML = `
+        <div class="result-grid" style="grid-template-columns:1fr 1fr;">
+            <div class="result-item" style="padding:6px;">
+                <div class="label" style="font-size:10px;">最终光泽</div>
+                <div class="val" style="font-size:16px;">${analysis.gloss_final !== null ? analysis.gloss_final.toFixed(1) : '—'}</div>
+            </div>
+            <div class="result-item" style="padding:6px;">
+                <div class="label" style="font-size:10px;">质量评级</div>
+                <div class="val" style="font-size:16px;${analysis.quality_rating === '优秀' ? 'color:#60d060' : analysis.quality_rating === '良好' ? 'color:#e0c040' : 'color:#e06040'}">${analysis.quality_rating || '—'}</div>
+            </div>
+            <div class="result-item" style="padding:6px;">
+                <div class="label" style="font-size:10px;">光泽范围</div>
+                <div class="val" style="font-size:13px;">${analysis.gloss_min !== null ? analysis.gloss_min.toFixed(0) : '—'} ~ ${analysis.gloss_max !== null ? analysis.gloss_max.toFixed(0) : '—'}</div>
+            </div>
+            <div class="result-item" style="padding:6px;">
+                <div class="label" style="font-size:10px;">平均光泽</div>
+                <div class="val" style="font-size:13px;">${analysis.gloss_mean !== null ? analysis.gloss_mean.toFixed(1) : '—'}</div>
+            </div>
+            <div class="result-item" style="padding:6px;">
+                <div class="label" style="font-size:10px;">晶粒度</div>
+                <div class="val" style="font-size:13px;">${analysis.grain_size !== null ? analysis.grain_size.toFixed(1) + 'μm' : '—'}</div>
+            </div>
+            <div class="result-item" style="padding:6px;">
+                <div class="label" style="font-size:10px;">粗糙度</div>
+                <div class="val" style="font-size:13px;">${analysis.roughness !== null ? analysis.roughness.toFixed(2) : '—'}</div>
+            </div>
+        </div>
+        <div class="section-header" style="margin-top:10px;">工艺建议</div>
+        ${notesHtml || '<div style="font-size:11px;color:#806040;">暂无建议</div>'}
+        ${analysis.cooling_gloss_correlation ? `<div class="analysis-note" style="margin-top:8px;">冷却-光泽相关系数: ${(analysis.cooling_gloss_correlation.correlation || 0).toFixed(3)}</div>` : ''}
+    `;
+
+    document.getElementById('analysisNoteContainer').innerHTML = '';
+    if (notes.length > 0) {
+        const primaryNote = document.createElement('div');
+        primaryNote.className = 'analysis-note';
+        primaryNote.textContent = '分析: ' + notes[0];
+        document.getElementById('analysisNoteContainer').appendChild(primaryNote);
+    }
+}
+
+function matchArtifact() {
+    if (!stateMachine.simResult) return;
+    
+    const data = {
+        gloss: stateMachine.simResult.surfaceQuality.gloss,
+        grain_size: stateMachine.simResult.grainStructure.austeniteGrainSize,
+        roughness: stateMachine.simResult.surfaceQuality.roughness,
+        mold_type: stateMachine.moldType,
+        temperature: stateMachine.temperature,
+        cooling_rate: stateMachine.coolingRate
+    };
+    
+    apiService.matchArtifactToCasting(data)
+        .then(r => {
+            const matches = r.data || [];
+            if (matches.length === 0) {
+                alert('未找到匹配的文物');
+                return;
+            }
+            const match = matches[0];
+            const scoreClass = match.match_score >= 70 ? 'match-high' : match.match_score >= 40 ? 'match-med' : 'match-low';
+            alert(`最佳匹配: ${match.artifact.name}\n`
+                + `朝代: ${match.artifact.dynasty || '未知'}\n`
+                + `匹配度: ${match.match_score.toFixed(1)}%\n`
+                + `相似度: ${(match.similarity || 0).toFixed(3)}\n\n`
+                + `${match.artifact.description || '无描述'}`);
+            updateStatus(`文物匹配完成: ${match.artifact.name} (匹配度 ${match.match_score.toFixed(0)}%)`, 'done');
+        })
+        .catch(e => {
+            updateStatus('文物匹配失败: ' + e.message, 'error');
+        });
+}
+
+function loadSnapshots() {
+    const list = document.getElementById('snapshotList');
+    list.innerHTML = '<div style="color:#a08050;text-align:center;padding:12px;">加载中...</div>';
+    
+    apiService.getSnapshots()
+        .then(r => {
+            const snapshots = r.data || [];
+            if (snapshots.length === 0) {
+                list.innerHTML = '<div style="color:#806040;font-size:12px;text-align:center;padding:12px;">暂无快照</div>';
+                return;
+            }
+            list.innerHTML = '';
+            snapshots.slice(0, 10).forEach(sn => {
+                const div = document.createElement('div');
+                div.className = 'snapshot-item';
+                div.onclick = () => loadSnapshot(sn);
+                const date = new Date(sn.created_at).toLocaleString('zh-CN');
+                div.innerHTML = `
+                    <div class="sn-name">${sn.name}</div>
+                    <div class="sn-info">${sn.temperature}°C · ${sn.cooling_rate}°C/s · 光泽${sn.gloss ? sn.gloss.toFixed(0) : '—'} · ${date}</div>
+                `;
+                list.appendChild(div);
+            });
+        })
+        .catch(e => {
+            list.innerHTML = '<div style="color:#806040;font-size:12px;text-align:center;padding:12px;">加载失败</div>';
+        });
+}
+
+function loadSnapshot(snapshot) {
+    const result = AncientMetallurgyFramework.importFromDatabase(snapshot);
+    displayResults(result);
+    updateStatus(`已加载快照: ${snapshot.name}`, 'done');
+}
+
+function animate(timestamp) {
+    if (!lastTime) lastTime = timestamp;
+    const dt = Math.min(0.05, (timestamp - lastTime) / 1000);
+    lastTime = timestamp;
+
+    if (stateMachine.isActive()) {
+        stateMachine.update(dt);
+        updateParticles(dt);
+        updateCharts();
+        checkPhaseTransition();
+    }
+
+    render();
+    animationId = requestAnimationFrame(animate);
+}
+
+function updateParticles(dt) {
+    particleSystem.update(dt);
+    
+    if (stateMachine.phase === 'pouring') {
+        const cx = mainCanvas.width * 0.5;
+        const mold = MoldDefinitions[stateMachine.moldType];
+        const moldTopY = mold.outer.reduce((min, [, y]) => Math.min(min, y), 1) * mainCanvas.height;
+        
+        particleSystem.spawnSpark(cx, moldTopY, 0.8);
+        particleSystem.spawnSmoke(cx, moldTopY, 0.6);
+        
+        const inner = mold.inner.map(([px, py]) => [px * mainCanvas.width, py * mainCanvas.height]);
+        const x1 = inner.reduce((min, [px]) => Math.min(min, px), 9999);
+        const x2 = inner.reduce((max, [px]) => Math.max(max, px), 0);
+        const topY = inner.reduce((min, [, py]) => Math.min(min, py), Infinity);
+        const botY = inner.reduce((max, [, py]) => Math.max(max, py), -Infinity);
+        
+        if (stateMachine.fillLevel > 0.1) {
+            particleSystem.spawnBubble(x1, x2, topY, botY, 0.7);
+        }
+    }
+    
+    if ((stateMachine.phase === 'pouring' || stateMachine.phase === 'cooling') && stateMachine.currentTemp > 232) {
+        const cx = mainCanvas.width * 0.5;
+        const mold = MoldDefinitions[stateMachine.moldType];
+        const topY = mold.outer.reduce((min, [, y]) => Math.min(min, y), 1) * mainCanvas.height;
+        particleSystem.spawnHeatWave(cx, topY, stateMachine.time);
+        particleSystem.spawnSmoke(cx, topY, 0.3);
+    }
+}
+
+function checkPhaseTransition() {
+    if (stateMachine.phase === 'pouring' && stateMachine.phase === 'cooling') {
+        updateStatus('熔锡浇铸完成，正在冷却凝固...', 'cooling');
+    }
+    if (stateMachine.isDone() && !document.getElementById('btnSave').disabled === false) {
+        displayResults(stateMachine.simResult);
+        updateStatus('铸造完成！可保存快照进行光泽分析和文物匹配', 'done');
+        document.getElementById('btnSave').disabled = false;
+        document.getElementById('btnStart').disabled = false;
+    }
+}
+
+function render() {
+    renderer.clear();
+    renderer.drawBackground();
+    renderer.drawCrucible(stateMachine);
+    
+    const mold = MoldDefinitions[stateMachine.moldType];
+    renderer.drawPourStream(stateMachine, mold);
+    renderer.drawMold(stateMachine.moldType);
+    renderer.drawTinFill(stateMachine, stateMachine.results, stateMachine.moldType);
+    
+    if (stateMachine.phase === 'cooling' || stateMachine.phase === 'done') {
+        renderer.drawShrinkageEffect(stateMachine.results, stateMachine.moldType);
+    }
+    
+    particleSystem.draw();
+    renderer.drawInfoOverlay(stateMachine, stateMachine.results);
+}
+
+function drawIdle() {
+    const idleState = {
+        phase: 'idle',
+        temperature: parseInt(tempSlider.value),
+        currentTemp: parseInt(tempSlider.value),
+        fillLevel: 0,
+        solidifyLevel: 0,
+        time: Date.now() / 1000
+    };
+    
+    renderer.clear();
+    renderer.drawBackground();
+    renderer.drawCrucible(idleState);
+    renderer.drawMold(moldSelect.value);
+    renderer.drawInfoOverlay(idleState, null);
+}
+
+function updateCharts() {
+    const elapsed = stateMachine.elapsed;
+    const coolingData = stateMachine.getCoolingCurveForChart();
+    const glossData = stateMachine.getGlossCurveForChart();
+    const grainData = stateMachine.getGrainCurveForChart();
+    const currentPoint = stateMachine.getCurrentCoolingGlossPoint();
+    const currentGloss = currentPoint?.gloss;
+
+    if (currentChartType === 'cooling') {
+        coolingChart.drawCoolingCurve(coolingData, elapsed);
+    } else if (currentChartType === 'gloss') {
+        glossChart.drawGlossCurve(glossData, elapsed, currentGloss);
+    } else if (currentChartType === 'grain') {
+        grainChart.drawGrainSizeCurve(grainData, elapsed);
+    }
+
+    if (currentChart2Type === 'glosstemp') {
+        glossTempChart.drawGlossTempMap(glossData);
+    } else if (currentChart2Type === 'surface3d') {
+        surface3DChart.drawGloss3DSurface(glossData, stateMachine.coolingRate);
+    }
+}
+
+function switchChart(type) {
+    currentChartType = type;
+    document.querySelectorAll('.chart-tabs .chart-tab').forEach(tab => {
+        if (tab.parentElement.previousElementSibling?.tagName === 'H3' && 
+            tab.parentElement.nextElementSibling?.classList.contains('chart-container')) {
+            if (tab.dataset.chart) {
+                tab.classList.toggle('active', tab.dataset.chart === type);
+            }
+        }
+    });
+    updateCharts();
+}
+
+function switchChart2(type) {
+    currentChart2Type = type;
+    document.querySelectorAll('.chart-tabs .chart-tab').forEach(tab => {
+        if (tab.dataset.chart2) {
+            tab.classList.toggle('active', tab.dataset.chart2 === type);
+        }
+    });
+    updateCharts();
+}
+
+function clearCharts() {
+    coolingChart.clear();
+    glossChart.clear();
+    grainChart.clear();
+    glossTempChart.clear();
+    surface3DChart.clear();
+}
+
+function displayResults(r) {
+    if (!r) return;
+    
+    const integrity = r.overallQuality?.integrityScore ?? r.integrity ?? null;
+    const gloss = r.surfaceQuality?.gloss ?? r.gloss ?? null;
+    const shrinkage = r.solidification?.shrinkage ?? r.shrinkage ?? null;
+    const grainSize = r.grainStructure?.austeniteGrainSize ?? r.grainSize ?? null;
+    const solidTime = r.solidification?.totalTime ?? r.solidificationTime ?? null;
+    const das = r.grainStructure?.primaryDAS ?? r.dendriteArmSpacing ?? null;
+    const secondaryDAS = r.grainStructure?.secondaryDAS ?? r.secondaryDAS ?? null;
+    const nucleation = r.grainStructure?.nucleationRate ?? r.nucleationRate ?? null;
+    const growth = r.grainStructure?.growthRate ?? r.growthRate ?? null;
+    const fluidity = r.fluidity?.fluidityIndex ?? r.fluidity ?? null;
+    const fillLevel = r.fluidity?.maxFillLevel ?? r.fillLevelFinal ?? null;
+    const roughness = r.surfaceQuality?.roughness ?? r.roughness ?? null;
+    const oxide = r.surfaceQuality?.oxideLayerThickness ?? r.oxideLayerThickness ?? null;
+    const porosity = r.grainStructure?.porosity ?? r.porosity ?? null;
+    const viscosity = r.fluidity?.viscosity ?? r.viscosity ?? null;
+    const quality = r.overallQuality?.qualityIndex ?? null;
+
+    updateResult('resIntegrity', integrity, 'score');
+    updateResult('resGloss', gloss, 'gloss');
+    updateResult('resShrinkage', shrinkage !== null ? shrinkage.toFixed(2) + '%' : null, 'shrinkage');
+    updateResult('resGrain', grainSize !== null ? grainSize.toFixed(1) + 'μm' : null, 'grain');
+    updateResult('resSolidTime', solidTime !== null ? solidTime.toFixed(1) + 's' : null);
+    updateResult('resDendrite', das !== null ? das.toFixed(1) + 'μm' : null);
+    updateResult('resSecondaryDAS', secondaryDAS !== null ? secondaryDAS.toFixed(1) + 'μm' : null);
+    updateResult('resNucleation', nucleation !== null ? nucleation.toFixed(2) : null);
+    updateResult('resGrowth', growth !== null ? (growth * 1000).toFixed(1) : null);
+    updateResult('resFluidity', fluidity !== null ? fluidity.toFixed(1) : null);
+    updateResult('resFill', fillLevel !== null ? (fillLevel * 100).toFixed(0) + '%' : null);
+    updateResult('resRoughness', roughness !== null ? roughness.toFixed(2) : null);
+    updateResult('resOxide', oxide !== null ? (oxide * 1000).toFixed(1) + 'nm' : null);
+    updateResult('resPorosity', porosity !== null ? porosity.toFixed(1) + '%' : null);
+    updateResult('resViscosity', viscosity !== null ? viscosity.toFixed(3) : null);
+    updateResult('resQuality', quality !== null ? quality.toFixed(1) : null, 'score');
+
+    updateQualityBar('barIntegrity', integrity);
+    updateQualityBar('barGloss', gloss);
+
+    if (r.processParams) {
+        stateMachine.results = {
+            coolingRate: r.processParams.coolingRate,
+            grainSize: grainSize,
+            gloss: gloss,
+            integrity: integrity,
+            shrinkage: shrinkage,
+            solidificationTime: solidTime,
+            fillLevelFinal: fillLevel
+        };
+    }
+}
+
+function updateResult(id, value, type = null) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (value === null || value === undefined) {
+        el.textContent = '—';
+        el.className = 'val';
+        return;
+    }
+    el.textContent = value;
+    el.className = 'val';
+    
+    if (type === 'score') {
+        const v = parseFloat(value);
+        if (v >= 80) el.classList.add('good');
+        else if (v >= 50) el.classList.add('ok');
+        else el.classList.add('bad');
+    } else if (type === 'gloss') {
+        const v = parseFloat(value);
+        if (v >= 70) el.classList.add('good');
+        else if (v >= 40) el.classList.add('ok');
+        else el.classList.add('bad');
+    } else if (type === 'grain') {
+        const v = parseFloat(value);
+        if (v <= 3) el.classList.add('good');
+        else if (v <= 6) el.classList.add('ok');
+        else el.classList.add('bad');
+    } else if (type === 'shrinkage') {
+        const v = parseFloat(value);
+        if (v <= 2) el.classList.add('good');
+        else if (v <= 4) el.classList.add('ok');
+        else el.classList.add('bad');
+    }
+}
+
+function updateQualityBar(id, value) {
+    const el = document.getElementById(id);
+    if (!el || value === null || value === undefined) return;
+    const v = Math.max(0, Math.min(100, parseFloat(value)));
+    el.style.width = v + '%';
+    el.style.background = v >= 70 ? '#60d060' : v >= 40 ? '#e0c040' : '#e06040';
+}
+
+function clearResults() {
+    document.querySelectorAll('.result-item .val').forEach(el => {
+        el.textContent = '—';
+        el.className = 'val';
+    });
+    document.querySelectorAll('.quality-bar-fill').forEach(el => {
+        el.style.width = '0%';
+    });
+    document.getElementById('glossAnalysisResult').innerHTML = '完成浇铸并保存快照后可执行光泽分析';
+    document.getElementById('analysisNoteContainer').innerHTML = '';
+}
+
+function updateStatus(text, type = '') {
+    statusBar.textContent = text;
+    statusBar.className = 'status-bar' + (type ? ' ' + type : '');
+}
+
+window.addEventListener('load', init);
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "tin-casting-simulator",
+  "version": "1.0.0",
+  "description": "古代锡器铸造模拟全栈应用",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node init-db.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sql.js": "^1.10.3",
+    "cors": "^2.8.5"
+  }
+}
